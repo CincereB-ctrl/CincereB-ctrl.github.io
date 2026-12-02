@@ -11,11 +11,24 @@
 	<link rel="stylesheet" href="css/styles.css" type="text/css">
 	</head>
 	<body>
+		<div id="container">
+			<!--Mobile Nav/Menu -->
+			<nav class="mobile-nav">
+				<div id="menu-links">
+					<a href="index.html">Home</a>
+					<a href="about.html">About Me</a>
+					<a href="projects.html">Projects</a>
+					<a href="contact.html">Contact Me</a>
+				</div>
+				<a class="menu-icon" onclick="hamburger()">
+					<div>&#9776;</div>
+				</a>
+			</nav>
 	<header>
 	<h1>My Portfolio</h1>
 	</header>
 	
-	<nav>
+	<nav class="tablet-desktop">
 	<ul>
 	<li><a href="index.html">Home</a></li> 
 	<li><a href="about.html">About Me</a></li> 
@@ -36,5 +49,6 @@
 	
 	<footer>
 	</footer>
+	<script src="scripts/script.js"></script>
 	</body>
 </html>
