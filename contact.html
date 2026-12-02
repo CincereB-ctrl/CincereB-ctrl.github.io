@@ -9,13 +9,27 @@
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 	<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap" rel="stylesheet">
 	<link rel="stylesheet" href="css/styles.css" type="text/css">
+	<script src="scripts/script.js"></script>
 	</head>
 	<body>
+		<div id="container">
+			<!--Mobile Nav/Menu -->
+			<nav class="mobile-nav">
+				<div id="menu-links">
+					<a href="index.html">Home</a>
+					<a href="about.html">About Me</a>
+					<a href="projects.html">Projects</a>
+					<a href="contact.html">Contact Me</a>
+				</div>
+				<a class="menu-icon" onclick="hamburger()">
+					<div>&#9776;</div>
+				</a>
+			</nav>
 	<header>
 	<h1>Contact Me Here!</h1>
 	</header>
 	
-	<nav>
+	<nav class="tablet-desktop">
 	<ul>
 	<li><a href="index.html">Home</a></li> 
 	<li><a href="about.html">About Me</a></li> 
